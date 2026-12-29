@@ -57,7 +57,7 @@
 
 I run my life on systems — Notion databases, AI agent workflows, and custom tools. If a workflow exists, I've probably turned it into a product.
 
-- ⚙️ [**ai-operating-system**](https://github.com/gonzalovn93/ai-operating-system) — Curated architecture of 43+ AI-native workflows across product, content, and personal productivity.
+- ⚙️ [**ai-operating-system**](https://github.com/gonzalovn93/ai-operating-system) — Curated architecture of 54+ AI-native workflows across product, content, and personal productivity.
 - 🎬 [**WhatIfStudios**](https://github.com/gonzalovn93/whatifstudios) — Automated AI video pipeline that generates cinematic "what if" matchup videos from research & script to voice, video, and YouTube publish (~$1.43/video).
 - 🧠 [**model-stack**](https://github.com/gonzalovn93/model-stack) — Decision framework, best-model-per-task registry, and codebase scanner to catch stale or deprecated AI model IDs.
 - 🎓 [**ai-study-hub**](https://github.com/gonzalovn93/ai-study-hub) — Interactive study companion for the Berkeley Haas Business AI curriculum (Map / Learn / Quiz / Ask).
@@ -78,11 +78,11 @@ I run my life on systems — Notion databases, AI agent workflows, and custom to
 
 ## ✍️ Writing
 
-I share product thinking, AI workflows, and builder lessons with 14K+ followers on LinkedIn.
+I share product thinking, AI workflows, and builder lessons with 15.9K+ followers on LinkedIn.
 
 → [linkedin.com/in/gonzalov93](https://linkedin.com/in/gonzalov93)  
 → [gonzavasquez.vercel.app](https://gonzavasquez.vercel.app/)
 
 ---
 
-*Views and side projects here are my own.*
+*The opinions and side projects stated here are my own, not those of my company.*
